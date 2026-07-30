@@ -1,0 +1,17 @@
+# compiled output
+bin/
+out/
+*.class
+*.jar.original
+
+# Eclipse
+.settings/
+.project
+.classpath
+.metadata/
+
+# IDE / OS
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
